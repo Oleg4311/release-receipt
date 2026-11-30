@@ -88,7 +88,7 @@ TypeScript исполняется напрямую (type stripping в Node 24), 
 
 ## Лицензия
 
-MIT · Сделано с помощью Claude
+MIT
 
 ## English
 
